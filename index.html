@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+    <meta charset="UTF-8">
+   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procenet - Pagina principal</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./nube.png">
+  
+</head>
+<body>
+    <div class="principal">
+        <div class="cabecera">
+            <h1>Procenet</h1>
+            <img src="./nube.png" width="50px" height="50px">
+            <div class="busqueda">  
+                <input type="text" name="buscador" placeholder="Buscar en Procenet">
+                <button type="button" id="botonsesion" onclick="logout(this)">Iniciar sesión</button>
+            </div>  
+        </div>
+        <div class="content">
+            <div class="left-content">
+                <div class="posteo">
+                    <h2>Pedro Juan Caballero</h2>
+                    <h3>Posteado el 14/05/1811 a las 20:30hs Android - Paraguay</h3>
+                    <p>Buenas, patriotas. Les habla Pedro Juan Caballero. Les cuento que la noche antes del grito de libertad estábamos todos listos… menos yo, que no encontraba mi espada. Revolví medio cuartel hasta que un compañero me dice: “Tranquilo, Pedro, usá esta cuchara, igual vas a hacer historia.” Y bueno, con cuchara o sin cuchara, lo importante era que ya somos libres.</p>
+                    <button id="botonsesion" class="likes-box" onclick="alert('Te gusto esta publicacion.')">24034 Likes</button>
+
+           
+                </div>
+                <div class="posteo">
+                    <h2>José de San Martín</h2>
+                    <h3>Posteado el 15/08/1840 a las 13:30hs Windows - Argentina</h3>
+                    <p>Hoy les vengo a contar el drama que casi impide el cruce de los Andes… Resulta que esa mañana me levanté motivadísimo, el sol brillaba, los caballos relinchaban y yo dije: “¡Hoy liberamos medio continente!” Pero antes… necesitaba mi mate. Le pido al soldado: “Traiga la yerba, soldado, que sin mate no hay independencia.” Y el tipo me dice: “Mi general… el viento se la llevó.” Yo lo miré. Él me miró. Los Andes nos miraron a los dos. En ese momento sentí que el verdadero desafío no era cruzar montañas, sino seguir sin mate.</p>
+                    <button id="botoncontador" class="likes-box"><p id = "contador"> 0 Likes</p></button>
+                
+                </div>
+            </div>
+            <div class="panel-derecho">
+                <div class="definition-box">
+                    <h2>Procenet está definido por <strong>TU REVOLUCIÓN</strong></h2>
+                    <button id="add-definition-btn" class="add-btn" onclick="destroy_el(this)">Agregar publicación</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>

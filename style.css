@@ -1,0 +1,138 @@
+body {
+    background-color: #F5F8FA;
+    color: #0F1419;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.principal {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    margin: 40px 0;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 0 40px;
+    border: 2px solid #E1306C;
+}
+
+.cabecera h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.busqueda {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.busqueda input {
+    padding: 8px 12px;
+    border: 2px solid #E1306C;
+    border-radius: 6px;
+    width: 300px; /* Reducido para mejor fit en móviles */
+}
+
+.busqueda button {
+    background-color: #E1306C;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+.content {
+    display: flex;
+    gap: 40px;
+    margin: 0 40px 40px;
+}
+
+.left-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.posteo {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    border: 2px solid #E1306C;
+}
+
+.posteo h2 {
+    font-size: 24px;
+    margin: 0 0 10px 0;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h3 {
+    font-size: 14px;
+    color: gray;
+    margin: 0 0 15px 0;
+}
+
+.posteo p {
+    font-size: 16px;
+    margin: 0 0 15px 0;
+}
+
+.likes-box {
+    background-color: #E1306C; /* Amarillo como en Dojonary */
+    color: white;
+    border-radius: 6px;
+    padding: 8px 12px;
+    text-align: center;
+    font-weight: bold;
+    width: fit-content;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.panel-derecho {
+    width: 300px; 
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    height: fit-content;
+    align-self: flex-start;
+    border: 2px solid #E1306C;
+}
+
+.definition-box {
+    text-align: center;
+}
+
+.definition-box h2 {
+    font-size: 20px;
+    color: #0F1419;
+    margin-bottom: 30px;
+}
+
+.add-btn {
+    background-color: #E1306C; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+
+
